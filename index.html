@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Book ur Trip</title>
+</head>
+<body style="background-color:lightgreen">
+<form action=" " method="post">
+<h1 style="text-align:center">Ticket Booking Form</h1><br>
+<label>Full Name:</label>
+<input type="text" id="textname" name="names" required><br><br>
+<label>Email:</label>
+<input type="email" id="email" name="emailid" required><br><br>
+<label>Phone no:</lable>
+<input type="tel" id=" phno" name="phone no" required><br><br>
+<label>Offer code:</label>
+<input type="text" id="code" name="code" value="not avl" disabled><br>
+<label>Set-password:</label>
+<input type="password" id="pass" name="word"  maxlength="10" required><br><br>
+<label>Ticket-id</label>
+<input type="text" id=" ticket-id" name="number" value="CT2CS23" readonly ><br><br>
+<label>From:</label><br>
+<textarea id="p1" name="place1" row="5"></textarea><br><br>
+<label>To:</label><br>
+<textarea id="p2" name="place2" row="5"></textarea><br><br>
+<label>Journey Date</label>
+<input type="date" id="date" name="date"><br><br>
+<lable>Prefered Time</label>
+<input type="time" id="time" name="time" required><br><br>
+<label>Journey Type:</label><br>
+<input type="radio" id=" button1" name="group1" >One way<br>
+<input type="radio" id=" button" name="group1">Two way
+<br><br>
+
+<lable>Food options</lable><br>
+<input type="checkbox" id=" check" name=" check" >Sandwhich<br>
+<input type="checkbox" id=" check1" name=" check">Chips,biscuits<br>
+<input type="checkbox" id=" check2" name=" check">Veg-stuffed<br>
+<input type="checkbox" id=" check" name=" check">milkshake<br><br>
+
+<label>Choose ur Class</lable><br>
+<select>
+<option>--select the class--</option>
+<option>NON-AC</option>
+<option>AC</option>
+<option>SEMI-SLEEPER</option>
+<option>GENERAL</option>
+</select><br><br>
+
+<label>Number of tickets:</label>
+<input type="number" id="num" name="num" min="1" max="5"  required><br><br>
+
+<label>Address</label><br>
+<textarea id="address" name="adress" row="5"></textarea><br><br>
+<input type="submit" value="book my ticket">
+<input type="reset" >
+</form>
+</body>
+</html>
